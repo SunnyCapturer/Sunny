@@ -1,4 +1,9 @@
-# sunny
+# Sunny
+
+[简体中文](README.zh_CN.md)
+
+> **Sunny’s source code and commit history have moved to XMuli/Sunny.** [Website](https://sunny.xmuli.tech/) · [Source](https://github.com/XMuli/Sunny) · [SnipArc downloads](https://sniparc.mosuzo.com/download)
+
 A screenshot tool, and to achieve the function of the general module encapsulation
 
 
