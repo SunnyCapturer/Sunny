@@ -16,7 +16,7 @@
 
 </div>
 
-> **Sunny 2.x is frozen and kept here as a historic archive.** The Sunny website, the code and its full commit history now live in [XMuli/Sunny](https://github.com/XMuli/Sunny). This repository preserves the Sunny 2.x tree and the tags from `v1.0.0` (October 2023) to `v1.6.3` (May 2024).
+> **Sunny 2.x is frozen and kept here as a historic archive.** The Sunny website, the code and its full commit history now live in [XMuli/Sunny](https://github.com/XMuli/Sunny). This repository preserves the Sunny 2.x tree (up to `v1.6.3`) and the release tags from `v1.0.0` (October 2023) to `v1.6.2` (May 2024).
 
 <p align="center"><img src="assets/sunny-homepage.png" width="900" alt="Sunny website" /></p>
 

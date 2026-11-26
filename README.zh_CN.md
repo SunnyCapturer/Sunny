@@ -16,7 +16,7 @@
 
 </div>
 
-> **Sunny 2.x 已停止更新，此仓库作为历史归档保存。** Sunny 的官网、代码与完整提交历史现已迁至 [XMuli/Sunny](https://github.com/XMuli/Sunny)。本仓库保留 Sunny 2.x 的代码树，以及 `v1.0.0`（2023 年 10 月）至 `v1.6.3`（2024 年 5 月）的标签。
+> **Sunny 2.x 已停止更新，此仓库作为历史归档保存。** Sunny 的官网、代码与完整提交历史现已迁至 [XMuli/Sunny](https://github.com/XMuli/Sunny)。本仓库保留 Sunny 2.x 的代码树（至 `v1.6.3`），以及 `v1.0.0`（2023 年 10 月）至 `v1.6.2`（2024 年 5 月）的发布标签。
 
 <p align="center"><img src="assets/sunny-homepage.png" width="900" alt="Sunny 官网" /></p>
 
